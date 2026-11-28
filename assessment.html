@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment | Project Indira</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/assessment.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="assessment-body">
+
+    <!-- Top Navigation Bar -->
+    <header class="assessment-header">
+        <div class="header-left">
+            <div class="brand">
+                <img src="assets/logo.svg" alt="Logo" class="brand-logo-small">
+                <span class="brand-text-small">Project Indira</span>
+            </div>
+            <div class="candidate-info">
+                <span class="candidate-label">Candidate:</span>
+                <span class="candidate-name-small">Indira Priyadarshini Nayak</span>
+            </div>
+        </div>
+        
+        <div class="header-center">
+            <h1 class="exam-title-small">Java Developer Mock Assessment</h1>
+        </div>
+        
+        <div class="header-right">
+            <div class="timer-container">
+                <span class="timer-label">Time Left:</span>
+                <span id="timer-display" class="timer-value">90:00</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar-container">
+        <div id="progress-bar-fill" class="progress-bar-fill" style="width: 0%;"></div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="assessment-main">
+        
+        <!-- Left Side: Question Area -->
+        <section class="question-section">
+            
+            <!-- Question Meta Info -->
+            <div class="question-meta">
+                <div class="meta-left">
+                    <span class="question-number">Question <span id="current-q-number">1</span> of 100</span>
+                    <span class="divider">|</span>
+                    <span id="question-category" class="question-category">Core Java</span>
+                    <span id="question-difficulty" class="difficulty-badge easy">Easy</span>
+                </div>
+                <div class="meta-right">
+                    <span class="marks-info">Marks: +1</span>
+                </div>
+            </div>
+
+            <!-- Question Content -->
+            <div class="question-content-wrapper">
+                <h2 id="question-text" class="question-text">
+                    <!-- Question text will be injected here by JS -->
+                    Loading question...
+                </h2>
+                
+                <!-- Code Snippet Container (Optional) -->
+                <div id="code-snippet-container" class="code-snippet-container hidden">
+                    <pre><code id="code-snippet"></code></pre>
+                </div>
+
+                <!-- Options Container -->
+                <div id="options-container" class="options-container">
+                    <!-- Options will be injected here by JS -->
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="question-actions">
+                <div class="action-left">
+                    <button id="mark-review-btn" class="btn btn-secondary btn-sm">
+                        <span class="icon">🚩</span> Mark for Review
+                    </button>
+                    <button id="clear-response-btn" class="btn btn-secondary btn-sm">
+                        <span class="icon">✖</span> Clear Response
+                    </button>
+                </div>
+                <div class="action-right">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>
+                        ← Previous
+                    </button>
+                    <button id="next-btn" class="btn btn-primary">
+                        Save & Next →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Side: Question Palette -->
+        <aside class="palette-section">
+            <div class="palette-header">
+                <h3>Question Palette</h3>
+            </div>
+            
+            <!-- Legend -->
+            <div class="palette-legend">
+                <div class="legend-item">
+                    <span class="legend-box answered"></span> Answered
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box not-answered"></span> Not Answered
+                </div>
+                <div class="legend-item">
+                    <span class="legend-box review"></span> Marked for Review
+                </div>
+            </div>
+
+            <!-- Navigation Grid -->
+            <div id="palette-grid" class="palette-grid">
+                <!-- Question number buttons will be injected here by JS -->
+            </div>
+
+            <!-- Submit Button Area -->
+            <div class="palette-footer">
+                <button id="submit-test-btn" class="btn btn-primary btn-block">
+                    Submit Test
+                </button>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Submission Confirmation Modal -->
+    <div id="submit-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 class="modal-title">Submit Assessment?</h2>
+            <p class="modal-desc">Are you sure you want to submit your assessment? Once submitted, you cannot re-enter the test.</p>
+            
+            <div class="modal-summary" id="modal-summary">
+                <!-- Summary will be injected here -->
+            </div>
+
+            <div class="modal-actions">
+                <button id="cancel-submit-btn" class="btn btn-secondary">Cancel</button>
+                <button id="confirm-submit-btn" class="btn btn-primary">Yes, Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/config.js"></script>
+    <script src="js/questions.js"></script> <!-- Abhi nahi bani, next step mein banayenge -->
+    <script src="js/storage.js"></script>   <!-- Abhi nahi bani -->
+    <script src="js/ui.js"></script> 
+    <script src="js/scoring.js"></script>       <!-- Abhi nahi bani -->
+    <script src="js/assessment.js"></script> <!-- Abhi nahi bani -->
+</body>
+</html>

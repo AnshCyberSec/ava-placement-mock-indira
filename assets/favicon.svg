@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+    <!-- Background Circle -->
+    <circle cx="32" cy="32" r="30" fill="#6B2C3E" />
+    
+    <!-- Letter 'I' -->
+    <path d="M24 20 H40 V24 H34 V40 H40 V44 H24 V40 H30 V24 H24 Z" fill="#FBF7F0" />
+    
+    <!-- Subtle Sage Accent (Representing a Java coffee cup steam/bean hint) -->
+    <path d="M46 18 Q50 22 46 26" fill="none" stroke="#7A8B6F" stroke-width="3" stroke-linecap="round" />
+    <path d="M42 14 Q48 20 42 28" fill="none" stroke="#7A8B6F" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>

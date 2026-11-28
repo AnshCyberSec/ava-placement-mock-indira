@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indira Priyadarshini Nayak | Java Developer Mock Assessment</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/welcome.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="welcome-body">
+
+    <!-- Main Container -->
+    <main class="welcome-container">
+        
+        <!-- Header / Logo Area -->
+        <header class="welcome-header">
+            <div class="brand">
+                <img src="assets/logo.svg" alt="Project Indira Logo" class="brand-logo">
+                <span class="brand-text">Project Indira</span>
+            </div>
+            <div class="assessment-badge">Mock Assessment</div>
+        </header>
+
+        <!-- Welcome Hero Section -->
+        <section class="welcome-hero">
+            <h1 class="candidate-name">Welcome, Indira Priyadarshini Nayak.</h1>
+            <h2 class="assessment-title">Java Developer – Campus Placement Mock Assessment</h2>
+            <p class="assessment-subtitle">
+                This assessment is designed to evaluate your technical proficiency in Java, Web Technologies, and Database concepts. Please read the instructions carefully before you begin.
+            </p>
+        </section>
+
+        <!-- Assessment Details Grid -->
+        <section class="assessment-details-grid">
+            <div class="detail-card">
+                <div class="detail-icon">📝</div>
+                <div class="detail-info">
+                    <span class="detail-label">Total Questions</span>
+                    <span class="detail-value">100 MCQs</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">🎯</div>
+                <div class="detail-info">
+                    <span class="detail-label">Total Marks</span>
+                    <span class="detail-value">100 Marks</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">⏱️</div>
+                <div class="detail-info">
+                    <span class="detail-label">Duration</span>
+                    <span class="detail-value">90 Minutes</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <div class="detail-icon">📊</div>
+                <div class="detail-info">
+                    <span class="detail-label">Difficulty</span>
+                    <span class="detail-value">Easy to Moderate</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instructions Section -->
+        <section class="instructions-section">
+            <h3>Instructions & Guidelines</h3>
+            <ul class="instructions-list">
+                <li>The assessment consists of <strong>100 multiple-choice questions</strong>.</li>
+                <li>Each question carries <strong>1 mark</strong>. There is <strong>no negative marking</strong>.</li>
+                <li>You have exactly <strong>90 minutes</strong> to complete the test. The timer will start as soon as you click on "Start Assessment".</li>
+                <li>Use the <strong>Save & Next</strong> button to save your answer and move to the next question.</li>
+                <li>You can navigate between questions using the <strong>Question Palette</strong> on the right side.</li>
+                <li>Use the <strong>Mark for Review</strong> button to flag a question if you want to revisit it later.</li>
+                <li>If the timer runs out, the assessment will be <strong>submitted automatically</strong>.</li>
+                <li>Do not refresh the page or close the window during the assessment, as it may lead to loss of progress. (Your progress is saved locally).</li>
+                <li>Once submitted, you will not be able to re-enter the assessment.</li>
+            </ul>
+        </section>
+
+        <!-- Declaration & Start Button -->
+        <section class="start-section">
+            <label class="declaration-checkbox">
+                <input type="checkbox" id="agree-checkbox">
+                <span class="checkmark"></span>
+                I have read and understood all the instructions, and I agree to proceed.
+            </label>
+            
+            <button id="start-btn" class="btn btn-primary" disabled>
+                Start Assessment
+                <span class="btn-arrow">→</span>
+            </button>
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/config.js"></script>
+    <script src="js/welcome.js"></script>
+    <script src="js/scoring.js"></script>
+</body>
+</html>

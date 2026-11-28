@@ -1,0 +1,176 @@
+/* ==========================================================================
+   PROJECT INDIRA - GLOBAL STYLES (main.css)
+   ========================================================================== */
+
+/* --- 1. CSS Variables (Design Tokens) --- */
+:root {
+    /* Color Palette */
+    --color-ivory: #FBF7F0;
+    --color-sage: #7A8B6F;
+    --color-sage-dark: #5C6B52;
+    --color-sage-light: #E8EDE6;
+    --color-charcoal: #2E2E2E;
+    --color-charcoal-light: #4A4A4A;
+    --color-burgundy: #6B2C3E;
+    --color-burgundy-hover: #542231;
+    --color-gold: #C9A96A;
+    --color-white: #FFFFFF;
+    --color-border: #E2DDD3;
+    
+    /* Semantic Colors */
+    --bg-main: var(--color-ivory);
+    --bg-card: var(--color-white);
+    --text-main: var(--color-charcoal);
+    --text-muted: var(--color-charcoal-light);
+    --text-inverse: var(--color-ivory);
+    
+    /* Typography */
+    --font-heading: 'Fraunces', serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Spacing & Layout */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+    
+    /* Shadows & Radius */
+    --shadow-sm: 0 2px 8px rgba(46, 46, 46, 0.05);
+    --shadow-md: 0 8px 24px rgba(46, 46, 46, 0.08);
+    --shadow-lg: 0 12px 32px rgba(46, 46, 46, 0.12);
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
+
+/* --- 2. Reset & Base Styles --- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-main);
+}
+
+a {
+    color: var(--color-burgundy);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--color-burgundy-hover);
+}
+
+ul, ol {
+    list-style-position: inside;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- 3. Shared Components (Buttons) --- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--color-burgundy);
+    color: var(--color-white);
+    box-shadow: 0 4px 12px rgba(107, 44, 62, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: var(--color-burgundy-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(107, 44, 62, 0.3);
+}
+
+.btn-primary:disabled {
+    background-color: #C4C4C4;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+    color: #FFFFFF;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--color-border);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-sage-light);
+    border-color: var(--color-sage);
+}
+
+/* --- 4. Scrollbar Styling (Premium feel) --- */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #D1C9BD;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-sage);
+}
+
+/* --- 5. Text Selection --- */
+::selection {
+    background-color: var(--color-sage-light);
+    color: var(--color-charcoal);
+}
+
+/* --- 6. Utility Classes --- */
+.text-center { text-align: center; }
+.text-muted { color: var(--text-muted); }
+.hidden { display: none !important; }

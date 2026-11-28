@@ -1,0 +1,506 @@
+/* ==========================================================================
+   PROJECT INDIRA - ASSESSMENT PAGE STYLES (assessment.css)
+   ========================================================================== */
+
+/* --- Base Layout --- */
+.assessment-body {
+    background-color: #F5F6F8;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden; /* Prevent body scroll, we'll scroll inside sections */
+}
+
+/* --- Top Navigation Bar --- */
+.assessment-header {
+    background-color: var(--bg-card);
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 var(--spacing-lg);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+    flex-shrink: 0;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-logo-small {
+    width: 24px;
+    height: 24px;
+}
+
+.brand-text-small {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--color-burgundy);
+    font-size: 1.1rem;
+}
+
+.candidate-info {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-left: 1px solid var(--color-border);
+    padding-left: var(--spacing-lg);
+}
+
+.candidate-name-small {
+    font-weight: 600;
+    color: var(--color-charcoal);
+}
+
+.header-center {
+    text-align: center;
+}
+
+.exam-title-small {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.timer-container {
+    background-color: #FFF0F0;
+    border: 1px solid #FFD6D6;
+    padding: 6px 16px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.timer-label {
+    font-size: 0.85rem;
+    color: var(--color-burgundy);
+    font-weight: 600;
+}
+
+.timer-value {
+    font-family: monospace;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-burgundy);
+}
+
+/* --- Progress Bar --- */
+.progress-bar-container {
+    width: 100%;
+    height: 4px;
+    background-color: #E0E0E0;
+    flex-shrink: 0;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--color-sage);
+    transition: width 0.3s ease;
+}
+
+/* --- Main Content Layout --- */
+.assessment-main {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* --- Left Side: Question Area --- */
+.question-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-card);
+    padding: var(--spacing-lg);
+    overflow-y: auto;
+    border-right: 1px solid var(--color-border);
+}
+
+.question-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: var(--spacing-lg);
+    font-size: 0.9rem;
+}
+
+.meta-left {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.question-number {
+    font-weight: 600;
+    color: var(--color-charcoal);
+}
+
+.divider {
+    color: var(--color-border);
+}
+
+.question-category {
+    color: var(--text-muted);
+}
+
+.difficulty-badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.difficulty-badge.easy { background-color: #E8F5E9; color: #2E7D32; }
+.difficulty-badge.moderate { background-color: #FFF3E0; color: #E65100; }
+.difficulty-badge.challenging { background-color: #FFEBEE; color: #C62828; }
+
+.marks-info {
+    font-weight: 600;
+    color: var(--color-sage-dark);
+}
+
+.question-content-wrapper {
+    flex: 1;
+}
+
+.question-text {
+    font-family: var(--font-body);
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-charcoal);
+}
+
+/* Code Snippet Styling */
+.code-snippet-container {
+    background-color: #1E1E1E;
+    border-radius: var(--radius-sm);
+    padding: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    overflow-x: auto;
+}
+
+.code-snippet-container pre {
+    margin: 0;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: #D4D4D4;
+    line-height: 1.5;
+}
+
+/* Options Styling */
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.option-label {
+    display: flex;
+    align-items: flex-start;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    background-color: #FAFAFA;
+}
+
+.option-label:hover {
+    border-color: var(--color-sage);
+    background-color: var(--color-sage-light);
+}
+
+/* Selected Option State */
+.option-label.selected {
+    border-color: var(--color-sage-dark);
+    background-color: var(--color-sage-light);
+    box-shadow: 0 0 0 1px var(--color-sage-dark);
+}
+
+.option-input {
+    margin-top: 4px;
+    margin-right: 12px;
+    accent-color: var(--color-sage-dark);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.option-text {
+    font-size: 1rem;
+    color: var(--color-charcoal);
+    line-height: 1.5;
+}
+
+/* Question Actions (Footer) */
+.question-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    flex-shrink: 0;
+}
+
+.action-left, .action-right {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* --- Right Side: Question Palette --- */
+.palette-section {
+    width: 320px;
+    background-color: var(--bg-main);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+.palette-header {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.palette-header h3 {
+    font-size: 1.1rem;
+    font-family: var(--font-body);
+}
+
+.palette-legend {
+    padding: var(--spacing-md) var(--spacing-lg);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.legend-box {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid #CCC;
+}
+
+.legend-box.answered { background-color: var(--color-sage); border-color: var(--color-sage); }
+.legend-box.not-answered { background-color: #F5F6F8; }
+.legend-box.review { background-color: var(--color-burgundy); border-color: var(--color-burgundy); }
+
+/* Palette Grid */
+.palette-grid {
+    padding: var(--spacing-lg);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    flex: 1;
+    align-content: flex-start;
+}
+
+.palette-btn {
+    aspect-ratio: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    border: 1px solid #CCC;
+    background-color: #F5F6F8;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.palette-btn:hover {
+    border-color: var(--color-charcoal);
+}
+
+.palette-btn.answered {
+    background-color: var(--color-sage);
+    border-color: var(--color-sage-dark);
+    color: var(--color-white);
+}
+
+.palette-btn.review {
+    background-color: var(--color-burgundy);
+    border-color: var(--color-burgundy-hover);
+    color: var(--color-white);
+    /* Adding a slight inner border to distinguish review+answered */
+    box-shadow: inset 0 0 0 2px rgba(255,255,255,0.3); 
+}
+
+.palette-btn.current {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+}
+
+.palette-footer {
+    padding: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    background-color: var(--bg-main);
+}
+
+/* --- Modal Styling --- */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+}
+
+.modal-content {
+    background-color: var(--bg-card);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-md);
+    max-width: 500px;
+    width: 90%;
+    box-shadow: var(--shadow-lg);
+    animation: modalSlideUp 0.3s ease-out;
+}
+
+.modal-title {
+    font-size: 1.5rem;
+    color: var(--color-charcoal);
+    margin-bottom: var(--spacing-sm);
+}
+
+.modal-desc {
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-lg);
+    font-size: 0.95rem;
+}
+
+.modal-summary {
+    background-color: #F5F6F8;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--spacing-lg);
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.modal-summary-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-summary-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-charcoal);
+}
+
+.modal-summary-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--spacing-sm);
+}
+
+@keyframes modalSlideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .assessment-main {
+        flex-direction: column;
+    }
+    
+    .question-section {
+        border-right: none;
+        border-bottom: 1px solid var(--color-border);
+    }
+    
+    .palette-section {
+        width: 100%;
+        max-height: 300px; /* Allow scrolling inside palette */
+    }
+
+    .header-center {
+        display: none; /* Hide title on smaller screens to save space */
+    }
+}
+
+@media (max-width: 600px) {
+    .assessment-header {
+        padding: 0 var(--spacing-sm);
+        height: auto;
+        flex-wrap: wrap;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        gap: 10px;
+    }
+
+    .header-left {
+        gap: var(--spacing-sm);
+    }
+
+    .candidate-info {
+        border-left: none;
+        padding-left: 0;
+        display: none; /* Hide candidate name on very small screens */
+    }
+
+    .question-actions {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .action-left, .action-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .action-right .btn {
+        flex: 1;
+    }
+}
