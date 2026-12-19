@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assessment Result | Project Indira</title>
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    
+
     <!-- Stylesheets -->
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/result.css">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
@@ -31,21 +31,21 @@
     </header>
 
     <main class="result-container">
-        
+
         <!-- Hero Section: Score Card -->
         <section class="result-hero">
             <div class="hero-left">
                 <span class="subtitle">Assessment Completed</span>
                 <h1 class="result-title">Java Developer Mock Assessment</h1>
                 <p class="result-date" id="submission-date">Submitted on: --</p>
-                
+
                 <div class="score-display">
                     <span id="score-value" class="score-number">0</span>
-                    <span class="score-total">/ 100</span>
+                    <span class="score-total">/ 60</span>
                 </div>
                 <p class="score-label">Total Score</p>
             </div>
-            
+
             <div class="hero-right">
                 <div class="circular-progress">
                     <svg viewBox="0 0 100 100" class="progress-ring">
@@ -111,7 +111,7 @@
                     <button class="filter-btn" data-filter="unanswered">Unanswered</button>
                 </div>
             </div>
-            
+
             <div id="review-container" class="review-container">
                 <!-- Review items will be injected here by JS -->
             </div>
@@ -130,7 +130,7 @@
     <script src="js/questions.js"></script>
     <script src="js/storage.js"></script>
     <script src="js/ui.js"></script>
-    <script src="js/supabase-client.js"></script> <!-- Next file -->
-    <script src="js/result.js"></script> <!-- Next file -->
+    <script src="js/supabase-client.js"></script>
+    <script src="js/result.js"></script>
 </body>
 </html>
